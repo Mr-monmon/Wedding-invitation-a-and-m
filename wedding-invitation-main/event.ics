@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Wedding Invitation//A & M//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wedding-a-and-m-20260709@invitation
+DTSTAMP:20260101T000000Z
+SUMMARY:حفل زفاف A & M
+DTSTART:20260709T180000Z
+DTEND:20260709T220000Z
+LOCATION:صالة قصر اليوسفي، الجبيهة، عمّان، الأردن
+DESCRIPTION:يسعدنا مشاركتكم فرحة زفاف A & M. \nالموقع: https://maps.app.goo.gl/dzxbT9Hqp85ze4vx5
+END:VEVENT
+END:VCALENDAR
